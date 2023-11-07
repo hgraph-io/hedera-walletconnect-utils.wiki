@@ -24,7 +24,7 @@
   * Blade (Ints)
   * Calaxy (Jason)
   * WallaWallet (Rob)
-  * Dropp (Shawn)
+  * Dropp (Raj)
 * HIP-820 updates - 5 mins
 * Swirlds (Greg) - 5 mins
 * Questions - 10 mins
