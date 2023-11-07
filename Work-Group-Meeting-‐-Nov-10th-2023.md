@@ -17,6 +17,17 @@
 * Jason Fabritz (Calaxy)
 * Rob Kainz (WallaWallet)
 * Raj Singaravelu (Dropp)
+* Ashe Oro (Swirlds Labs)
+* Greg Scullard (Swirlds Labs)
+* Jesse Whiteside (Hashport)
+* Ken Anderson (Launchbadge)
+* Kiran Pachai (Tuum Technologies)
+* Manu (Kabila)
+* Devin (Swirlds Labs)
+* Milan (8Bees)
+* Ryan Arndt (Swirlds Labs)
+* Serg (Swirlds Labs)
+* Tony Camero
 * Other attendees TBD...
 
 ### Agenda:
