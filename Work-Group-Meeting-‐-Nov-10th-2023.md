@@ -1,0 +1,51 @@
+# Hedera WalletConnect Working Group Meeting
+**Meeting Date:** November 10th 2023 at 1pm ET (17:00 UTC)
+
+**Meeting Recording (Video):** Google Drive Link
+
+*This page will be updated after meeting ends.*
+
+---
+
+### Attendance:
+
+* Brandon Davenport (Doerksen & Davenport Inc.)
+* Tyler McDonald (Hgraph)
+* Other attendees...
+
+### Agenda:
+* Begin recording
+* Take attendance
+* Intro & recap (Brandon) - 5 mins
+* Progress report (Tyler) - 10 mins
+* Wallet updates - 20 mins
+  * HashPack (Tyler)
+  * Kabila (Adrian)
+  * Blade (Ints)
+  * Calaxy (Jason)
+  * WallaWallet (Rob)
+  * Dropp (Shawn)
+* HIP-820 updates - 5 mins
+* Swirlds (Greg) - 5 mins
+* Questions - 10 mins
+* Closing - 5 mins
+  * Next steps
+  * Votes
+  * End recording
+* Open discussion
+
+### Votes:
+* Make meeting public
+
+### Materials
+* [Official announcement](https://x.com/hgraph_io/status/1716896744498180540) (Hgraph)
+* [HIP-820 discussion](https://github.com/hashgraph/hedera-improvement-proposal/discussions/819) (Github)
+* [Project milestones](https://github.com/hgraph-io/hedera-walletconnect-utils/milestones?direction=asc&sort=due_date&state=open) (Github)
+* [Project tasks](https://github.com/orgs/hgraph-io/projects/4/views/1) (Github)
+
+
+---
+
+### Meeting Notes:
+
+*This will be updated after the call*
