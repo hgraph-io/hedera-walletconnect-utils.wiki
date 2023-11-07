@@ -11,7 +11,13 @@
 
 * Brandon Davenport (Doerksen & Davenport Inc.)
 * Tyler McDonald (Hgraph)
-* Other attendees...
+* Tyler Coté (HashPack)
+* Adrián Marín (Kabila)
+* Ints Haquani (Blade Labs)
+* Jason Fabritz (Calaxy)
+* Rob Kainz (WallaWallet)
+* Raj Singaravelu (Dropp)
+* Other attendees TBD...
 
 ### Agenda:
 * Begin recording
