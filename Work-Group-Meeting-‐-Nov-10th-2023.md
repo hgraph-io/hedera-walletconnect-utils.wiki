@@ -51,7 +51,12 @@
 * Open discussion
 
 ### Votes:
-* TBD
+* Publicize video recording and notes for this meeting (majority vote via poll)
+  * Results: Passed/Denied (0y / 0n)
+* Wallets (3) to commit to Dec 1st integration (verbal confirmation)
+  * Results: Wallet X, Wallet Y, Wallet Z
+* Approve and share Github project milestones (majority vote via poll)
+  * Results: Passed/Denied (0y / 0n)
 
 ### Materials
 * [Official announcement](https://x.com/hgraph_io/status/1716896744498180540) (Hgraph)
