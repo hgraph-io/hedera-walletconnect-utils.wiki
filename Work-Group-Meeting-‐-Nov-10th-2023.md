@@ -50,7 +50,7 @@
   * End recording
 * Open discussion
 
-### Votes:
+### Votes (TBD):
 * Publicize video recording and notes for this meeting (majority vote via poll)
   * Results: Passed/Denied (0y / 0n)
 * Wallets (3) to commit to Dec 1st integration (verbal confirmation)
