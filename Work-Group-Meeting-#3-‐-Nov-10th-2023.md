@@ -1,4 +1,3 @@
-# Hedera WalletConnect Working Group Meeting
 **Meeting Date:** November 10th 2023 at 1pm ET (17:00 UTC)
 
 **Meeting Recording (Video):** Google Drive Link →
