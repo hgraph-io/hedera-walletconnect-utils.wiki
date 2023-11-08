@@ -19,7 +19,6 @@
 * Raj Singaravelu (Dropp)
 * Ashe Oro (Swirlds Labs)
 * Greg Scullard (Swirlds Labs)
-* Jesse Whiteside (Hashport)
 * Ken Anderson (Launchbadge)
 * Kiran Pachai (Tuum Technologies)
 * Manu (Kabila)
@@ -52,7 +51,7 @@
 * Open discussion
 
 ### Votes:
-* Make meeting public
+* TBD
 
 ### Materials
 * [Official announcement](https://x.com/hgraph_io/status/1716896744498180540) (Hgraph)
