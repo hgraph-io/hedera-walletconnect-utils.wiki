@@ -42,10 +42,9 @@
   * Dropp (Shawn/Raj)
 * HIP-820 updates - 5 mins
 * Swirlds (Ashe/Greg) - 5 mins
-* Questions - 10 mins
+* Votes - 5 mins
 * Closing - 5 mins
   * Next steps
-  * Votes
   * End recording
 * Open discussion
 
