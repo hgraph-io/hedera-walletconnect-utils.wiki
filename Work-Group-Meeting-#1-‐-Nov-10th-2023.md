@@ -37,7 +37,7 @@
   * Kabila (Adrian)
   * Blade (Ints)
   * Calaxy (Jason)
-  * WallaWallet (Rob)
+  * WallaWallet (Jeremy/Rob)
   * Dropp (Shawn/Raj)
 * HIP-820 updates - 5 mins
 * Swirlds (Ashe/Greg) - 5 mins
