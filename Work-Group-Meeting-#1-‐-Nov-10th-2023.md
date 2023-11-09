@@ -18,7 +18,6 @@
 * Raj Singaravelu (Dropp)
 * Ashe Oro (Swirlds Labs)
 * Greg Scullard (Swirlds Labs)
-* Ken Anderson (Launchbadge)
 * Kiran Pachai (Tuum Technologies)
 * Manu (Kabila)
 * Devin (Swirlds Labs)
