@@ -14,6 +14,7 @@
 * Adrián Marín (Kabila)
 * Ints Haquani (Blade Labs)
 * Ty Smith (Swirlds Labs)
+* Anurag Misra (Dropp)
 * Jason Fabritz (Calaxy)
 * Rob Kainz (WallaWallet)
 * Raj Singaravelu (Dropp)
@@ -40,10 +41,10 @@
 * Wallet updates - 20 mins
   * HashPack (Tyler)
   * Kabila (Adrian)
-  * Blade (Ints)
+  * Blade (Volodymyr)
   * Calaxy (Jason)
-  * WallaWallet (Jeremy/Rob)
-  * Dropp (Shawn/Raj)
+  * WallaWallet (Jeremy)
+  * Dropp (Anurag)
 * HIP-820 updates - 5 mins
 * Swirlds (Ashe/Greg) - 5 mins
 * Votes - 5 mins
