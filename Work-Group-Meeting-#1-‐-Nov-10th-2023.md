@@ -55,11 +55,11 @@
 
 ### Votes:
 * Publicize video recording and notes for this meeting (majority vote via poll)
-  * Results: Passed/Denied (18y / 1n)
+  * Results: Passed (18y / 1n)
 * Approve Dec 1st milestone of 3+ wallets integrated
   * Results: 3 wallets verbally confirmed
 * Approve and share Github project milestones (majority vote via poll)
-  * Results: Passed/Denied (17y / 0n)
+  * Results: Passed (17y / 0n)
 
 ### Materials
 * [Official announcement](https://x.com/hgraph_io/status/1716896744498180540) (Hgraph)
