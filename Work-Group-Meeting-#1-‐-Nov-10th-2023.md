@@ -13,6 +13,7 @@
 * Tyler Coté (HashPack)
 * Adrián Marín (Kabila)
 * Ints Haquani (Blade Labs)
+* Ty Smith (Swirlds Labs)
 * Jason Fabritz (Calaxy)
 * Rob Kainz (WallaWallet)
 * Raj Singaravelu (Dropp)
@@ -25,6 +26,10 @@
 * Ryan Arndt (Swirlds Labs)
 * Serg (Swirlds Labs)
 * Tony Camero
+* Jesse Whiteside (BCW)
+* Josh Levy (BCW)
+* Volodymyr (Blade Labs)
+* Francisco Fernández (Kabila)
 * Other attendees TBD...
 
 ### Agenda:
