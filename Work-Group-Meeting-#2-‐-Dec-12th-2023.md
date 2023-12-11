@@ -25,7 +25,7 @@
   * Questions & feedback
   * Perform vote
 * Community Beta Exit review
-* Perform votes
+* Vote to publish call
 * Open discussion
 * End recording
 
@@ -36,7 +36,8 @@
   * Results:
 
 ### Materials
-* 
+* [Method Signatures Document](https://docs.google.com/document/d/1GzVQHMgvrIQ7ngX0KdLhmj0kQtBcSRfgi85koNEuC7I/edit?usp=sharing)
+* [Community Beta Exit Announcement & Messaging](https://docs.google.com/document/d/1u7dcn2GqvVIEuOudxr0rBmcuoUenmn5Q9hJKSFoho4s/edit?usp=sharing)
 
 
 ---
