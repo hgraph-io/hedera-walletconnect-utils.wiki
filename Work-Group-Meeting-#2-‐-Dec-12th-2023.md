@@ -35,8 +35,6 @@
 ### Votes:
 * Publicize video recording and notes for this meeting (majority vote via poll)
   * Results:
-* Approve "Community Beta Exit" document (vote in document)
-  * Results: 
 * Approve Method Signatures (unanimous vote via poll)
   * Results:
 
