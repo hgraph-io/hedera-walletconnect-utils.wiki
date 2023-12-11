@@ -8,9 +8,10 @@
 
 * Brandon Davenport (Doerksen & Davenport Inc.)
 * Tyler McDonald (Hgraph)
-* Ashe Oro (Swirlds Labs)
+* Ty Smith (Swirlds Labs)
 * Tyler Coté (HashPack)
 * Adrián Marín (Kabila)
+* Manu Cabrera (Kabila)
 * Jason Fabritz (Calaxy)
 * Raj Singaravelu (Dropp)
 * Volodymyr Rozhnov (Blade Labs)
