@@ -20,13 +20,10 @@
 * Take attendance
 * Start recording/transcripts
 * Intro & recap
-* Progress report
-* Wallet updates
-  * HashPack
-  * Kabila
-  * Blade
-  * Calaxy
-  * Dropp
+* Method Signatures
+  * Discuss/review names, params, results
+  * Questions & feedback
+  * Perform vote
 * Community Beta Exit review
 * Perform votes
 * Open discussion
