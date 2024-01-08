@@ -34,7 +34,7 @@
   * Results:
 
 ### Materials
-* To beed added.
+* To be added.
 
 ---
 
