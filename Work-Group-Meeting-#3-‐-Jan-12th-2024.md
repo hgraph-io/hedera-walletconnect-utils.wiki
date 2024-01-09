@@ -20,6 +20,12 @@
 * Take attendance
 * Start recording/transcripts
 * Quick recap
+* Updates from wallets
+  * HashPack
+  * Kabila
+  * Blade
+  * Calaxy
+  * Dropp
 * WalletConnect repository
   * Recent updates
   * Community governance
