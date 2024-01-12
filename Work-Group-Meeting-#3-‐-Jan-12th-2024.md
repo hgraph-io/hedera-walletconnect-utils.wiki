@@ -4,7 +4,7 @@
 
 ---
 
-### Attendance (To Be Updated):
+### Attendance:
 
 * Brandon Davenport (Doerksen & Davenport Inc.)
 * Tyler McDonald (Hgraph)
