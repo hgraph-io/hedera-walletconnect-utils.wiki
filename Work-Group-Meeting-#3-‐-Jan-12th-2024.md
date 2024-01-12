@@ -1,6 +1,6 @@
 **Meeting Date:** January 12th 2024 at 1pm ET (18:00 UTC)
 
-**Meeting Recording (Video):** Google Drive Link →
+**Meeting Recording (Video):** [Google Drive Link →](https://drive.google.com/file/d/1eJc9FcB-dwDgJnWM1tPm4jK2MeXvC-CD/view?usp=sharing)
 
 ---
 
