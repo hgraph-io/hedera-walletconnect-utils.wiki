@@ -86,4 +86,4 @@
 
 #### Closing Remarks
 
-*   Brandon Davenport congratulated the group on its progress and emphasized the importance of collaboration among the community members.
+*   Brandon Davenport and Tyler McDonald congratulated the group on its progress and emphasized the importance of collaboration among the community members.
